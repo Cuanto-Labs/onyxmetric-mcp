@@ -51,4 +51,12 @@ You need an OnyxMetric account. Access never goes beyond your own role, and you 
 
 This repository holds the listing for the hosted server. The server's source is not public.
 
+## Network and credentials
+
+The plugin calls one address, `https://app.onyxmetric.com/api/mcp`. It ships no scripts or hooks and needs no API key or environment variable. Sign-in is OAuth in your browser.
+
+## License
+
+The files in this repository are under the [MIT License](LICENSE). The hosted OnyxMetric service, its name and its logo are not; use of the service is governed by the [OnyxMetric terms](https://onyxmetric.com/terms-and-conditions).
+
 Published by Cuanto Labs LLC.

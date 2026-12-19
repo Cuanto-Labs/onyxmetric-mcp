@@ -1,0 +1,12 @@
+{
+  "name": "onyxmetric",
+  "version": "1.0.0",
+  "description": "Read and manage OnyxMetric web analytics: traffic, errors, funnels, goals, sites and segments.",
+  "author": {
+    "name": "OnyxMetric",
+    "url": "https://onyxmetric.com"
+  },
+  "homepage": "https://onyxmetric.com",
+  "repository": "https://github.com/Cuanto-Labs/onyxmetric-mcp",
+  "license": "MIT"
+}
